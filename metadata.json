@@ -1,0 +1,6 @@
+{
+  "name": "AgroCapital Investments",
+  "description": "Plataforma profesional de inversión en agricultura sostenible, tecnología agrícola avanzada y cultivos de exportación con altos rendimientos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
